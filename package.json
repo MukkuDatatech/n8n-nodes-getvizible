@@ -1,0 +1,57 @@
+{
+	"name": "n8n-nodes-getvizible",
+	"version": "0.1.0",
+	"description": "n8n community node for Get AI Vizible: AI visibility, citations, competitors and AI crawler data for your brands",
+	"license": "MIT",
+	"homepage": "https://getvizible.online",
+	"keywords": [
+		"n8n-community-node-package",
+		"ai visibility",
+		"generative engine optimization",
+		"seo"
+	],
+	"author": {
+		"name": "Get AI Vizible (Techieon)",
+		"email": "hello@getvizible.online"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/MukkuDatatech/n8n-nodes-getvizible.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo",
+		"!dist/**/*.map"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/GetVizibleApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/GetVizible/GetVizible.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.7.4",
+		"eslint": "9.39.4",
+		"n8n-workflow": "3.7.3",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3",
+		"zod": "^4.6.7"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
